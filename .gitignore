@@ -7,4 +7,6 @@ __pycache__/
 *.mp3
 *.jpg
 *.png
+!assets/*.jpg
+!assets/*.png
 !examples/*.png
