@@ -8,13 +8,16 @@
 
 [![Agent Skill](https://img.shields.io/badge/Agent_Skill-标准兼容-d42e24?style=flat-square)](./skills/historical-map-documentary/SKILL.md)
 [![输出规格](https://img.shields.io/badge/输出规格-1080p_24fps_H.264-121620?style=flat-square)](#核心能力)
+[![视频样例](https://img.shields.io/badge/视频样例-观看成片演示-00a1d6?style=flat-square)](https://www.bilibili.com/video/BV16AkXzgEfr/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-e6b85c?style=flat-square)](#开源协议)
 
 <br />
 
-<img src="./assets/cover_16x9.jpg" alt="16:9 含 4:3 安全区视频封面展示" width="100%" />
+<a href="https://www.bilibili.com/video/BV16AkXzgEfr/">
+  <img src="./assets/cover_16x9.jpg" alt="16:9 含 4:3 安全区视频封面展示" width="100%" />
+</a>
 
-*自动生成的 16:9 高清视频封面（兼顾中央 4:3 安全区裁切，适配 YouTube 等主流视频平台）*
+*点击上方封面即可观看完整 1080p 渲染成片样例：[观看完整视频演示](https://www.bilibili.com/video/BV16AkXzgEfr/)*
 
 </div>
 

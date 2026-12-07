@@ -8,13 +8,16 @@ English | [简体中文](./README.zh-CN.md)
 
 [![Agent Skill](https://img.shields.io/badge/Agent_Skill-Compatible-d42e24?style=flat-square)](./skills/historical-map-documentary/SKILL.md)
 [![Resolution](https://img.shields.io/badge/Output-1080p_24fps_H.264-121620?style=flat-square)](#what-this-skill-covers)
+[![Sample Video](https://img.shields.io/badge/Sample_Video-Watch_Demo-00a1d6?style=flat-square)](https://www.bilibili.com/video/BV16AkXzgEfr/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-e6b85c?style=flat-square)](#license)
 
 <br />
 
-<img src="./assets/cover_16x9.jpg" alt="16:9 Widescreen Documentary Thumbnail with 4:3 Safe Center Zone" width="100%" />
+<a href="https://www.bilibili.com/video/BV16AkXzgEfr/">
+  <img src="./assets/cover_16x9.jpg" alt="16:9 Widescreen Documentary Thumbnail with 4:3 Safe Center Zone" width="100%" />
+</a>
 
-*Auto-generated 16:9 documentary thumbnail with 4:3 center-safe framing (YouTube & cross-platform ready)*
+*Click the cover above to watch the full rendered sample video: [Watch Full 1080p Demo](https://www.bilibili.com/video/BV16AkXzgEfr/)*
 
 </div>
 
